@@ -1,0 +1,3 @@
+@import "tailwindcss";
+@theme{--color-cream:#FFF8EC;--color-leaf:#2F6B3F;--color-saffron:#E8801C;--color-ink:#2B2A26;--font-display:'Fraunces',serif;--font-sans:'Nunito',system-ui,sans-serif}
+body{background:#FFF8EC;color:#2B2A26;font-family:var(--font-sans)}
